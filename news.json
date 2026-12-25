@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-24",
+  "date_label": "THURSDAY, DECEMBER 24, 2026",
+  "top": {
+    "kicker": "UKRAINE",
+    "headline": "Russia pounds Ukraine hours before a Christmas ceasefire",
+    "summary": "Missiles and drones hit Kyiv and other cities hours before a US-brokered Christmas truce began late Wednesday. Moscow said it hit military targets.",
+    "numbers": [
+      {
+        "value": "17",
+        "label": "killed, per AP (Al Jazeera/Reuters: at least 20)"
+      },
+      {
+        "value": "240+",
+        "label": "attack drones fired, per Zelenskyy"
+      },
+      {
+        "value": "48 h",
+        "label": "length of the Christmas ceasefire"
+      }
+    ],
+    "sources": [
+      "https://www.pbs.org/newshour/world/an-hourslong-russian-barrage-ahead-of-a-christmas-ceasefire-kills-17-people-in-ukraine",
+      "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+    ]
+  },
+  "stories": [
+    {
+      "kicker": "TRADE",
+      "headline": "US, China extend trade truce six months",
+      "body": "The truce now runs to July 10, 2027, not Jan. 10. Beijing still objects to a US chip-export bill.",
+      "index": "US-China truce extended to July 2027",
+      "sources": [
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008908408",
+        "https://specterworks.substack.com/p/the-morning-brief-2026-12-24"
+      ]
+    },
+    {
+      "kicker": "DIPLOMACY",
+      "headline": "Canada summons Russia envoy over Kyiv strike",
+      "body": "A Russian drone hit a Canadian diplomatic residence in Kyiv a day earlier, Minister Anand said.",
+      "index": "Canada summons Russian envoy",
+      "sources": [
+        "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire"
+      ]
+    },
+    {
+      "kicker": "TECH",
+      "headline": "Dutch court bars Meta smart-glasses sales",
+      "body": "An Amsterdam interim order halts sales in the Netherlands. Penalties start January 18, 2027.",
+      "index": "Dutch court halts Meta glasses sales",
+      "sources": [
+        "https://specterworks.substack.com/p/the-morning-brief-2026-12-24"
+      ]
+    },
+    {
+      "kicker": "UNITED STATES",
+      "headline": "Trump signs five-year farm bill",
+      "body": "It delays by two years a rule making states share some SNAP costs, and widens ethanol-gasoline access.",
+      "index": "Trump signs farm bill, SNAP delayed",
+      "sources": [
+        "https://specterworks.substack.com/p/the-morning-brief-2026-12-24"
+      ]
+    },
+    {
+      "kicker": "SOUTH KOREA",
+      "headline": "Nine-year Chey Tae-won court fight ends",
+      "body": "A final ruling orders the SK chairman to pay 944 billion won in cash to Roh Soh-yeong.",
+      "index": "Chey to pay 944bn won, ruling final",
+      "sources": [
+        "https://news.sbs.co.kr/english/article.do?news_id=N1008908408"
+      ]
+    }
+  ],
+  "notes": "Death toll differs by outlet: AP says 17, Al Jazeera/Reuters say at least 20; the image uses AP's 17 and labels it. Ceasefire start time differs (AP 11:01 p.m. vs Al Jazeera 21:00 GMT), so no start time is used. Items for Congo floods (115 dead) and Somali refugee ruling were not confirmed and are excluded.",
+  "index_top": "Russia hits Ukraine before truce"
+}
